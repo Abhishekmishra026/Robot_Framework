@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.11.6 on win32)" generated="2026-06-08T16:36:42.760950" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="D:\Robot_Framework\tests">
+<suite id="s1-s1" name="RestApiTests" source="D:\Robot_Framework\tests\RestApiTests.robot">
+<test id="s1-s1-t1" name="Get Posts List" line="11">
+<kw name="Create Session">
+<msg time="2026-06-08T16:36:42.855047" level="FAIL">No keyword with name 'Create Session' found.</msg>
+<arg>jsonplaceholder</arg>
+<arg>${BASE_URL}</arg>
+<status status="FAIL" start="2026-06-08T16:36:42.855047" elapsed="0.000000">No keyword with name 'Create Session' found.</status>
+</kw>
+<kw name="GET On Session">
+<var>${response}</var>
+<arg>jsonplaceholder</arg>
+<arg>/posts</arg>
+<status status="NOT RUN" start="2026-06-08T16:36:42.857389" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="NOT RUN" start="2026-06-08T16:36:42.857771" elapsed="0.000000"/>
+</kw>
+<kw name="To Json">
+<var>${json}</var>
+<arg>${response.content}</arg>
+<status status="NOT RUN" start="2026-06-08T16:36:42.857771" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<arg>${json[0]['userId']}</arg>
+<arg>1</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="NOT RUN" start="2026-06-08T16:36:42.859049" elapsed="0.000000"/>
+</kw>
+<kw name="Print Message" owner="CustomLibrary">
+<arg>REST API test completed</arg>
+<status status="NOT RUN" start="2026-06-08T16:36:42.859049" elapsed="0.000000"/>
+</kw>
+<doc>Call the public API and verify a successful JSON response.</doc>
+<status status="FAIL" start="2026-06-08T16:36:42.848336" elapsed="0.010713">No keyword with name 'Create Session' found.</status>
+</test>
+<doc>REST API tests for a sample public API</doc>
+<status status="FAIL" start="2026-06-08T16:36:42.826475" elapsed="0.032574"/>
+</suite>
+<suite id="s1-s2" name="SeleniumTests" source="D:\Robot_Framework\tests\SeleniumTests.robot">
+<test id="s1-s2-t1" name="Open Example Domain" line="8">
+<kw name="Open Browser To Example" owner="Browser">
+<kw name="Open Browser">
+<msg time="2026-06-08T16:36:42.888522" level="FAIL">No keyword with name 'Open Browser' found.</msg>
+<arg>https://example.com</arg>
+<arg>chrome</arg>
+<status status="FAIL" start="2026-06-08T16:36:42.888522" elapsed="0.000000">No keyword with name 'Open Browser' found.</status>
+</kw>
+<kw name="Maximize Browser Window">
+<status status="NOT RUN" start="2026-06-08T16:36:42.888522" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Page Contains Element">
+<arg>xpath://h1</arg>
+<status status="NOT RUN" start="2026-06-08T16:36:42.888522" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-06-08T16:36:42.886901" elapsed="0.001621">No keyword with name 'Open Browser' found.</status>
+</kw>
+<kw name="Title Should Be">
+<arg>Example Domain</arg>
+<status status="NOT RUN" start="2026-06-08T16:36:42.888522" elapsed="0.000000"/>
+</kw>
+<kw name="Print Message" owner="CustomLibrary">
+<arg>Selenium test started</arg>
+<status status="NOT RUN" start="2026-06-08T16:36:42.888522" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser">
+<status status="NOT RUN" start="2026-06-08T16:36:42.888522" elapsed="0.000000"/>
+</kw>
+<doc>Open example.com, validate the page title, and use a Python keyword.</doc>
+<status status="FAIL" start="2026-06-08T16:36:42.884893" elapsed="0.003629">No keyword with name 'Open Browser' found.</status>
+</test>
+<doc>Selenium tests for a sample website</doc>
+<status status="FAIL" start="2026-06-08T16:36:42.861633" elapsed="0.032411"/>
+</suite>
+<status status="FAIL" start="2026-06-08T16:36:42.765174" elapsed="0.134754"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="2" skip="0">Tests</stat>
+<stat name="RestApiTests" id="s1-s1" pass="0" fail="1" skip="0">Tests.RestApiTests</stat>
+<stat name="SeleniumTests" id="s1-s2" pass="0" fail="1" skip="0">Tests.SeleniumTests</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-06-08T16:36:42.828105" level="ERROR">Error in file 'D:\Robot_Framework\tests\RestApiTests.robot' on line 3: Importing library 'RequestsLibrary' failed: ModuleNotFoundError: No module named 'RequestsLibrary'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Scripts\robot.exe
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\python311.zip
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\DLLs
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Lib
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Lib\site-packages</msg>
+<msg time="2026-06-08T16:36:42.846382" level="ERROR">Error in file 'D:\Robot_Framework\resources\Api.resource' on line 2: Importing library 'RequestsLibrary' failed: ModuleNotFoundError: No module named 'RequestsLibrary'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Scripts\robot.exe
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\python311.zip
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\DLLs
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Lib
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Lib\site-packages</msg>
+<msg time="2026-06-08T16:36:42.872254" level="ERROR">Error in file 'D:\Robot_Framework\tests\SeleniumTests.robot' on line 3: Importing library 'SeleniumLibrary' failed: ModuleNotFoundError: No module named 'SeleniumLibrary'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Scripts\robot.exe
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\python311.zip
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\DLLs
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Lib
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Lib\site-packages</msg>
+<msg time="2026-06-08T16:36:42.882650" level="ERROR">Error in file 'D:\Robot_Framework\resources\Browser.resource' on line 2: Importing library 'SeleniumLibrary' failed: ModuleNotFoundError: No module named 'SeleniumLibrary'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Scripts\robot.exe
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\python311.zip
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\DLLs
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Lib
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311
+  C:\Users\Abhishek\AppData\Local\Programs\Python\Python311\Lib\site-packages</msg>
+</errors>
+</robot>

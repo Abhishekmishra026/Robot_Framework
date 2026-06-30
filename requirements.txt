@@ -1,0 +1,5 @@
+robotframework>=6.1.1
+robotframework-seleniumlibrary>=6.0
+robotframework-requests>=0.9
+selenium>=4.10
+requests>=2.31
